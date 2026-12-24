@@ -31,3 +31,26 @@ Para que lo veas bien, sigue estos pasos.
 - **Esc:** cerrar
 
 y yap
+
+```
+      teamoteamoteamo   teamoteamoteamo
+  * teamoteamoteamoteamoteamoteamoteamote
+  amoteamoteamoteamoteamoteamoteamoteamotea
+  moteamoteamoteamoteamoteamoteamoteamoteam
+  oteamoteamoteamoteamoteamoteamoteamoteamo
+   teamoteamoteamo         oteamoteamoteam
+    oteamoteamoteamoteamoteamoteamoteamot
+     eamoteamoteamoteamoteamoteamoteamot
+    .  eamoteamoteamoteamoteamoteamote
+          amoteamoteamoteamoteamote
+             amoteamoteamoteamot        *
+                 eamoteamote
+                      a
+
+            /\_/\             /\_/\
+           ( -.- )    <3     ( ^.^ )
+           /     \           /     \
+          (  | |  )_       _(  | |  )
+```
+
+lov u
