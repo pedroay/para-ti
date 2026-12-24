@@ -1,8 +1,3 @@
-"""Ramo de margaritas animado, hecho con letras.
-Dibujo original del ramo: diamondart.dev
-
-Teclas: Espacio = pausa   R = repetir   Esc = salir
-"""
 from __future__ import annotations
 
 import math
@@ -24,8 +19,7 @@ MENSAJE = (
 )
 FIRMA = ""                            
 
-PALABRA_PETALOS = "teamo"             # letras que forman los pétalos (sin espacios)
-
+PALABRA_PETALOS = "teamo"            
 DURACION = {                          # segundos de cada escena
     "polvo": 2.5,                     # 1. polvo dorado
     "tallos": 3.5,                    # 2. crecen los tallos
